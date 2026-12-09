@@ -1,0 +1,178 @@
+{
+  "job_id": "accent-275e223bc3c9",
+  "predicted_accent": "england",
+  "raw_model_score": 0.7738654613494873,
+  "validation_decision": "uncertain",
+  "validation_feedback": [
+    "The leading classifier prediction is England with a raw cosine similarity score of 0.774, but raw scores are not calibrated probabilities.",
+    "Linguistic evidence is completely empty, providing no supplementary support.",
+    "Acoustic evidence consists solely of weak ECAPA cosine similarity and descriptive Librosa measurements without independent validation.",
+    "There is no direct contradiction in the available evidence, but classifier reliability is not established and evidence is insufficient to approve."
+  ],
+  "llm_summary": "The validation decision for the accent prediction is uncertain, yielding a raw ECAPA cosine similarity of 0.774 for the leading prediction of England. The available evidence consists of weak acoustic measurements and empty linguistic evidence, which is insufficient to approve.",
+  "llm_summary_provider": "gemini",
+  "predictions": [
+    {
+      "accent": "england",
+      "score": 0.7738654613494873
+    },
+    {
+      "accent": "wales",
+      "score": 0.4018593430519104
+    },
+    {
+      "accent": "southatlandtic",
+      "score": 0.30145081877708435
+    },
+    {
+      "accent": "scotland",
+      "score": 0.28840550780296326
+    },
+    {
+      "accent": "us",
+      "score": 0.2837905287742615
+    },
+    {
+      "accent": "singapore",
+      "score": 0.26692283153533936
+    },
+    {
+      "accent": "newzealand",
+      "score": 0.2517412304878235
+    },
+    {
+      "accent": "ireland",
+      "score": 0.23721718788146973
+    },
+    {
+      "accent": "canada",
+      "score": 0.23652583360671997
+    },
+    {
+      "accent": "australia",
+      "score": 0.2120913565158844
+    },
+    {
+      "accent": "hongkong",
+      "score": 0.20977458357810974
+    },
+    {
+      "accent": "african",
+      "score": 0.176700621843338
+    },
+    {
+      "accent": "indian",
+      "score": 0.16133570671081543
+    },
+    {
+      "accent": "philippines",
+      "score": 0.15693756937980652
+    },
+    {
+      "accent": "malaysia",
+      "score": 0.09481118619441986
+    },
+    {
+      "accent": "bermuda",
+      "score": 0.06017160043120384
+    }
+  ],
+  "linguistic_evidence": [],
+  "acoustic_evidence": [
+    {
+      "evidence_type": "acoustic",
+      "feature": "ECAPA-TDNN cosine similarity",
+      "observation": "The local ECAPA model assigned this label the highest raw cosine similarity (0.774). This is not a confidence percentage.",
+      "candidate_accent": "england",
+      "strength": "weak",
+      "score": 0.7738654613494873,
+      "start_time": null,
+      "end_time": null
+    }
+  ],
+  "acoustic_features": {
+    "librosa": {
+      "sample_rate_hz": 16000,
+      "duration_seconds": 217.501313,
+      "frame_count": 6797,
+      "rms_amplitude": {
+        "mean": 0.058884,
+        "std": 0.052789,
+        "median": 0.053358
+      },
+      "zero_crossing_rate": {
+        "mean": 0.135224,
+        "std": 0.136308,
+        "median": 0.086426
+      },
+      "spectral_centroid_hz": {
+        "mean": 2107.877676,
+        "std": 1361.935479,
+        "median": 1709.210333
+      },
+      "spectral_bandwidth_hz": {
+        "mean": 1718.575791,
+        "std": 601.464599,
+        "median": 1712.81715
+      },
+      "spectral_rolloff_hz": {
+        "mean": 3820.489508,
+        "std": 2169.551805,
+        "median": 3570.3125
+      },
+      "fundamental_frequency_hz": {
+        "mean": 176.284676,
+        "std": 84.24032,
+        "median": 150.169779
+      },
+      "voiced_frame_ratio": 0.630719,
+      "mfcc": {
+        "coefficient_count": 13,
+        "mean": [
+          -297.62677,
+          51.310085,
+          12.376607,
+          14.795703,
+          6.409613,
+          -2.498222,
+          -13.635303,
+          -9.316342,
+          -13.986037,
+          -3.758252,
+          -3.548862,
+          -2.492154,
+          -4.282835
+        ],
+        "std": [
+          156.306686,
+          62.267288,
+          38.426079,
+          34.021053,
+          20.560211,
+          18.17004,
+          17.895615,
+          15.378409,
+          16.600779,
+          11.318295,
+          10.021024,
+          9.496922,
+          9.981922
+        ]
+      },
+      "interpretation": "Descriptive acoustic measurements only; these features are not calibrated accent probabilities."
+    },
+    "ecapa": {
+      "model": "SpeechBrain ECAPA-TDNN",
+      "sample_rate_hz": 16000,
+      "number_of_labels": 16,
+      "score_type": "cosine_similarity"
+    }
+  },
+  "warnings": [
+    "Linguistic indicators are supporting evidence only. They must not be treated as proof of a speaker's accent, nationality or identity.",
+    "No reliable regional vocabulary or spelling indicators were found in the transcript.",
+    "ECAPA outputs cosine similarities, not confidence percentages. Confidence calibration requires a representative labeled validation set."
+  ],
+  "errors": [],
+  "audio_duration_seconds": 217.501313
+}
